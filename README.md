@@ -262,4 +262,5 @@ experience better.
 Have a blog or online publication? Write about your cookiecutter-django tips and tricks, then send us a pull request with the link.
 #   c o o k i e - c u t t e r  
  #   c o o k i e - c u t t e r  
+ #   c o o k i e - c u t t e r  
  
